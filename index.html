@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prathamesh Thakare | Data Analyst Portfolio</title>
+  <meta name="description" content="Portfolio of Prathamesh Prashant Thakare — Entry-level Data Analyst skilled in Excel, SQL, Python, Power BI, and Data Visualization." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Frosted Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+        </span>
+        <span>Prathamesh Thakare</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#activities" class="nav-link">Activities</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <a href="Prathamesh_Thakare_Resume.pdf" download class="btn btn-primary btn-sm nav-cta">Resume</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow"></div>
+    <div class="container">
+      <div class="hero-split">
+        <div class="hero-left">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Data Analytics &middot; Business Intelligence &middot; SQL &amp; Power BI
+          </div>
+          <h1>Prathamesh P. Thakare</h1>
+          <p class="hero-summary">
+            B.Sc. Electronics graduate and aspiring Data Analyst skilled in Python, SQL (MySQL),
+            Microsoft Excel, and Power BI. Focused on turning raw data into clean, actionable
+            business insights through dashboards, EDA, and practical analytics projects.
+          </p>
+          <div class="hero-ctas">
+            <a href="Prathamesh_Thakare_Resume.pdf" download class="btn btn-primary btn-glow">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Resume
+            </a>
+            <a href="#contact" class="btn btn-outline">Email Me</a>
+            <a href="tel:+917972233076" class="btn btn-outline">+91 7972233076</a>
+          </div>
+          <div class="hero-meta">
+            <a href="https://github.com/prathamesh-thakare47" target="_blank" rel="noopener noreferrer">github.com/prathamesh-thakare47</a>
+            <span>&middot;</span>
+            <a href="https://www.linkedin.com/in/prathamesh-thakare-4479932b1" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <span>&middot;</span>
+            <span>Pune, Maharashtra, India</span>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="profile-frame">
+            <div class="profile-ring">
+              <div class="profile-monogram">
+                <div class="mono-initials">PT</div>
+                <div class="mono-sub">DATA ANALYST</div>
+                <div class="mono-bars" aria-hidden="true">
+                  <span style="height: 22px"></span>
+                  <span style="height: 36px"></span>
+                  <span style="height: 28px"></span>
+                  <span style="height: 48px"></span>
+                  <span style="height: 60px"></span>
+                </div>
+              </div>
+            </div>
+            <div class="profile-pill">B.Sc. Electronics &middot; Pratap College &middot; <strong class="emerald">CGPA 7.23</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4-Card KPI Strip -->
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <span class="kpi-label">B.Sc. Electronics CGPA</span>
+          <strong class="kpi-value emerald">7.23 / 10</strong>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Analytics Projects</span>
+          <strong class="kpi-value">2 Built</strong>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Transactions Analyzed</span>
+          <strong class="kpi-value">500 Records</strong>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Core Toolkit</span>
+          <strong class="kpi-value">Excel &middot; SQL &middot; Py &middot; BI</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container about-split">
+      <div class="about-left">
+        <span class="eyebrow">ABOUT</span>
+        <h2>Focused on practical, data-driven decision making.</h2>
+        <p>
+          I am a B.Sc. Electronics graduate from KES's Pratap College, Amalner (North Maharashtra
+          University) with a strong interest in Data Analytics, Business Intelligence, and reporting.
+          I enjoy cleaning messy datasets, writing SQL queries, building interactive dashboards, and
+          learning new analytical tools. As a fresher, I am actively seeking entry-level Data Analyst,
+          Junior Data Analyst, Associate Data Analyst, MIS Executive, Reporting Analyst, or BI Analyst roles.
+        </p>
+      </div>
+      <div class="about-pillars">
+        <div class="pillar-card">
+          <div class="icon-badge blue">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+          </div>
+          <h3>Data Analysis &amp; EDA</h3>
+          <p>Data cleaning, exploratory analysis, trend identification, and basic predictive modeling using Python.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="icon-badge teal">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3>SQL &amp; Databases</h3>
+          <p>Querying MySQL databases with filtering, aggregation, and reporting queries for structured insights.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="icon-badge indigo">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          </div>
+          <h3>BI &amp; Visualization</h3>
+          <p>Designing interactive Power BI dashboards, Excel reports, and Streamlit web dashboards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">SKILLS</span>
+        <h2>Technical Toolkit</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="card">
+          <div class="card-head-row">
+            <span class="icon-badge blue sm">SQL</span>
+            <h3>Programming &amp; Database</h3>
+          </div>
+          <div class="pills">
+            <span class="pill highlight">Python</span>
+            <span class="pill highlight">MySQL</span>
+            <span class="pill highlight">SQL Queries</span>
+            <span class="pill">Data Filtering</span>
+            <span class="pill">Aggregation</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head-row">
+            <span class="icon-badge teal sm">BI</span>
+            <h3>Data Visualization</h3>
+          </div>
+          <div class="pills">
+            <span class="pill highlight">Microsoft Power BI</span>
+            <span class="pill">Altair</span>
+            <span class="pill">Matplotlib</span>
+            <span class="pill">Seaborn</span>
+            <span class="pill">Interactive Dashboards</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head-row">
+            <span class="icon-badge indigo sm">PY</span>
+            <h3>Python Libraries</h3>
+          </div>
+          <div class="pills">
+            <span class="pill">Pandas (Basic)</span>
+            <span class="pill">NumPy (Basic)</span>
+            <span class="pill">Scikit-learn (Basic)</span>
+            <span class="pill">Streamlit (Basic)</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head-row">
+            <span class="icon-badge emerald-bg sm">DA</span>
+            <h3>Data Analysis</h3>
+          </div>
+          <div class="pills">
+            <span class="pill">Data Cleaning</span>
+            <span class="pill">Exploratory Data Analysis</span>
+            <span class="pill">Statistical Analysis</span>
+            <span class="pill">Anomaly Detection</span>
+            <span class="pill">Basic Predictive Modeling</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head-row">
+            <span class="icon-badge amber sm">TL</span>
+            <h3>Tools &amp; Productivity</h3>
+          </div>
+          <div class="pills">
+            <span class="pill highlight">Microsoft Excel</span>
+            <span class="pill">Microsoft PowerPoint</span>
+            <span class="pill">Jupyter Notebook</span>
+            <span class="pill">MySQL Workbench</span>
+            <span class="pill">GitHub</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head-row">
+            <span class="icon-badge purple sm">SS</span>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="pills">
+            <span class="pill">Problem Solving</span>
+            <span class="pill">Analytical Thinking</span>
+            <span class="pill">Communication</span>
+            <span class="pill">Teamwork</span>
+            <span class="pill">Attention to Detail</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-head-split">
+        <div>
+          <span class="eyebrow">PROJECTS</span>
+          <h2>Featured Analytics Work</h2>
+        </div>
+        <a href="https://github.com/prathamesh-thakare47" target="_blank" rel="noopener noreferrer" class="text-link">All repositories on GitHub &nearr;</a>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card">
+          <div class="project-head">
+            <div class="project-title-wrap">
+              <span class="icon-badge blue sm">FI</span>
+              <div>
+                <h3>AI-Powered MSME Financial Intelligence</h3>
+                <span class="project-sub">Cash Flow Prediction System</span>
+              </div>
+            </div>
+            <span class="cat-tag">Analytics &amp; ML</span>
+          </div>
+          <div class="metric-pill">500 transactions analyzed &middot; Isolation Forest &amp; Linear Regression</div>
+          <p class="project-desc">
+            Financial analysis and cash flow prediction system built using Python, MySQL, and Power BI
+            to analyze income, expenses, payment trends, and anomalies.
+          </p>
+          <div class="pills">
+            <span class="pill">Python</span>
+            <span class="pill">Pandas</span>
+            <span class="pill">NumPy</span>
+            <span class="pill">Scikit-learn</span>
+            <span class="pill">MySQL</span>
+            <span class="pill">Power BI</span>
+          </div>
+          <div class="project-foot">
+            <button class="btn-link" data-modal="msme">View Details</button>
+            <div class="project-actions">
+              <a href="https://github.com/prathamesh-thakare47/AI-Powered-MSME-Financial-Analysis" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-xs">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-head">
+            <div class="project-title-wrap">
+              <span class="icon-badge teal sm">JT</span>
+              <div>
+                <h3>Job Application Tracker</h3>
+                <span class="project-sub">Interactive Web Application</span>
+              </div>
+            </div>
+            <span class="cat-tag">Web App &amp; BI</span>
+          </div>
+          <div class="metric-pill">MySQL + Streamlit &middot; Excel &amp; CSV report export</div>
+          <p class="project-desc">
+            End-to-end web application to manage and track job applications, interviews, and
+            follow-ups with KPI dashboards, search, filtering, and SQL-backed reporting.
+          </p>
+          <div class="pills">
+            <span class="pill">Python</span>
+            <span class="pill">Streamlit</span>
+            <span class="pill">MySQL</span>
+            <span class="pill">Pandas</span>
+            <span class="pill">Altair</span>
+            <span class="pill">SQL</span>
+          </div>
+          <div class="project-foot">
+            <button class="btn-link" data-modal="tracker">View Details</button>
+            <div class="project-actions">
+              <a href="https://github.com/prathamesh-thakare47/Job-Application-Tracker" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-xs">GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activities & Continuous Learning -->
+  <section class="section" id="activities">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">ACTIVITIES &amp; LEARNING</span>
+        <h2>Extra-Curriculars &amp; Growth</h2>
+      </div>
+      <div class="two-col">
+        <div class="card">
+          <div class="card-head-between">
+            <h3>National Level Workshop on Android Application Development</h3>
+            <span class="cat-tag">Participant</span>
+          </div>
+          <p class="muted">Dadasaheb Dr. Suresh G. Patil College, Chopda, Dist. Jalgaon</p>
+        </div>
+        <div class="card">
+          <div class="card-head-between">
+            <h3>Independent Learning &ndash; Data Analytics</h3>
+            <span class="cat-tag">Ongoing</span>
+          </div>
+          <p class="muted">
+            Practicing Python, SQL, Microsoft Excel, and Power BI through hands-on exercises and
+            personal projects. Exploring data cleaning, analysis, and dashboard creation.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section (Asymmetric 2-col like reference) -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">EDUCATION</span>
+        <h2>Academic Background</h2>
+      </div>
+      <div class="edu-split">
+        <div class="card edu-main">
+          <div class="card-head-between">
+            <h3>Bachelor of Science (B.Sc.) in Electronics</h3>
+            <span class="date-pill">2023 &ndash; 2026</span>
+          </div>
+          <p class="edu-school">KES's Pratap College, Amalner</p>
+          <p class="muted">North Maharashtra University</p>
+          <div class="edu-footer">
+            <span>Cumulative GPA</span>
+            <strong class="emerald">7.23 / 10</strong>
+          </div>
+        </div>
+
+        <div class="edu-side">
+          <div class="card">
+            <div class="card-head-between">
+              <h3>12th HSC &ndash; Science</h3>
+              <span class="date-pill">2023</span>
+            </div>
+            <p class="edu-school">N.T. Mundada Junior College, Amalner</p>
+            <p class="muted">Maharashtra State Board (Nashik Division)</p>
+            <p class="edu-score">Score: <strong class="emerald">67.83%</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CONTACT</span>
+        <h2>Let's Connect</h2>
+      </div>
+      <div class="contact-split">
+        <div class="contact-left">
+          <div class="info-card">
+            <div>
+              <span class="info-label">Email</span>
+              <a href="mailto:thakareprathmesh47@gmail.com" class="info-value">thakareprathmesh47@gmail.com</a>
+            </div>
+            <button class="copy-btn" data-copy="thakareprathmesh47@gmail.com" title="Copy email">Copy</button>
+          </div>
+          <div class="info-card">
+            <div>
+              <span class="info-label">Phone</span>
+              <a href="tel:+917972233076" class="info-value">+91 7972233076</a>
+            </div>
+            <button class="copy-btn" data-copy="+91 7972233076" title="Copy phone">Copy</button>
+          </div>
+          <div class="info-card">
+            <div>
+              <span class="info-label">Location</span>
+              <span class="info-value">Pune District, Maharashtra, India</span>
+            </div>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com/prathamesh-thakare47" target="_blank" rel="noopener noreferrer" class="btn btn-outline full">GitHub</a>
+            <a href="https://www.linkedin.com/in/prathamesh-thakare-4479932b1" target="_blank" rel="noopener noreferrer" class="btn btn-outline full">LinkedIn</a>
+          </div>
+        </div>
+
+        <form class="card contact-form" id="contactForm">
+          <div class="form-row">
+            <label>Your Name <input type="text" id="cName" placeholder="Recruiter / Hiring Manager" required /></label>
+            <label>Your Email <input type="email" id="cEmail" placeholder="name@company.com" required /></label>
+          </div>
+          <label>Subject <input type="text" id="cSubject" placeholder="Entry-Level Data Analyst Opportunity" required /></label>
+          <label>Message <textarea id="cMessage" rows="4" placeholder="Hi Prathamesh, we'd love to discuss..." required></textarea></label>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <a href="mailto:thakareprathmesh47@gmail.com" class="btn btn-outline">Open in Email App</a>
+          </div>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> Prathamesh Thakare &middot; Pune, Maharashtra, India</div>
+      <div class="footer-mid">
+        <a href="mailto:thakareprathmesh47@gmail.com">thakareprathmesh47@gmail.com</a>
+        <span>&middot;</span>
+        <a href="tel:+917972233076">+91 7972233076</a>
+      </div>
+      <div class="footer-right">
+        <a href="https://github.com/prathamesh-thakare47" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/prathamesh-thakare-4479932b1" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#home">&uarr; Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <span class="eyebrow" id="modalTag">PROJECT DETAILS</span>
+      <h3 id="modalTitle"></h3>
+      <p class="metric-pill" id="modalMetric"></p>
+      <p class="muted" id="modalDesc"></p>
+      <h4 class="modal-sub">KEY HIGHLIGHTS</h4>
+      <ul class="modal-list" id="modalBullets"></ul>
+      <div class="pills" id="modalTech"></div>
+      <div class="modal-actions">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modalGithub">View Code on GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
