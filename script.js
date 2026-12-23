@@ -46,14 +46,13 @@ document.querySelectorAll(".copy-btn").forEach((btn) => {
 const projectData = {
   msme: {
     tag: "FINANCIAL ANALYTICS & ML",
-    title: "AI-Powered MSME Financial Intelligence & Cash Flow Prediction System",
-    metric: "500 transactions analyzed · Isolation Forest & Linear Regression",
-    desc: "Built a financial analysis and cash flow prediction system using Python, MySQL, and Power BI to analyze MSME financial transactions, identify trends, detect anomalies, and visualize actionable insights.",
+    title: "AI-Powered MSME Financial Intelligence & Income Prediction System",
+    metric: "500 transactions · 3-page Power BI · ₹42,134 net loss identified",
+    desc: "Built a financial analysis and income prediction system using Python, SQL, and Power BI to analyze MSME financial transactions, identify key expense drivers, detect anomalies, and predict income.",
     bullets: [
-      "Analyzed 500 financial transactions to identify income, expenses, and payment trends.",
-      "Performed data cleaning and Exploratory Data Analysis (EDA) using Python.",
-      "Used SQL queries to analyze financial performance, customer transactions, and payment status.",
-      "Developed an interactive Power BI dashboard to visualize financial insights.",
+      "Cleaned and analyzed 500 sample financial transactions using Python (EDA) and SQL.",
+      "Built a 3-page Power BI dashboard for income, expenses and payment status.",
+      "Identified a net loss of ₹42,134, with Marketing as the largest expense category (24.4%).",
       "Applied Isolation Forest for anomaly detection and Linear Regression for income prediction."
     ],
     tech: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Scikit-learn", "MySQL", "Power BI"],
