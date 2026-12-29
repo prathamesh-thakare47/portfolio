@@ -45,47 +45,47 @@ document.querySelectorAll(".copy-btn").forEach((btn) => {
 // Project Details Modal
 const projectData = {
   fraud: {
-    tag: "FRAUD DETECTION & RISK ANALYTICS",
+    tag: "BANKING & RISK ANALYTICS",
     title: "Banking Fraud Analytics Dashboard",
     metric: "56,746 transactions · 95 fraud cases · 0.17% fraud rate",
-    desc: "Built an end-to-end banking fraud detection analytics dashboard combining Python, SQL, Power BI, and an interactive Vercel web view with live CSV upload.",
+    desc: "Built an end-to-end banking fraud analytics dashboard using Python, SQL, Power BI, and Excel to analyze transaction patterns and report key KPIs.",
     bullets: [
-      "Analyzed 56,746 banking transactions to identify 95 fraud cases (0.17% fraud rate).",
-      "Evaluated classification performance using a Precision-Recall curve.",
-      "Visualized fraud distribution by hour of day and transaction amount bins.",
-      "Deployed a live dynamic dashboard on Vercel supporting instant CSV uploads."
+      "Cleaned and analyzed 56,746 banking transactions to identify 95 fraud cases (0.17% fraud rate).",
+      "Analyzed transaction trends by hour of day and amount bins using Python and SQL queries.",
+      "Designed interactive KPI cards and visual reporting views in Power BI.",
+      "Supported live CSV upload for dynamic dashboard exploration."
     ],
-    tech: ["Python", "SQL", "Scikit-learn", "Power BI", "Chart.js", "Vercel"],
+    tech: ["Python", "SQL", "Power BI", "Excel", "Tableau"],
     live: "https://banking-fraud-analytics.vercel.app/",
     github: "https://github.com/prathamesh-thakare47/banking-fraud-analytics"
   },
   msme: {
-    tag: "FINANCIAL ANALYTICS & ML",
-    title: "AI-Powered MSME Financial Intelligence & Income Prediction System",
+    tag: "FINANCIAL ANALYTICS & BI",
+    title: "AI-Powered MSME Financial Intelligence Dashboard",
     metric: "500 transactions · 3-page Power BI · ₹42,134 net loss identified",
-    desc: "Built a financial analysis and income prediction system using Python, SQL, and Power BI to analyze MSME financial transactions, identify key expense drivers, detect anomalies, and predict income.",
+    desc: "Built a financial analysis dashboard using Python, SQL, Excel, and Power BI to analyze MSME financial transactions, track income vs. expenses, and visualize payment status.",
     bullets: [
       "Cleaned and analyzed 500 sample financial transactions using Python (EDA) and SQL.",
-      "Built a 3-page Power BI dashboard for income, expenses and payment status.",
+      "Built a 3-page Power BI dashboard for income, expenses, and payment status.",
       "Identified a net loss of ₹42,134, with Marketing as the largest expense category (24.4%).",
-      "Applied Isolation Forest for anomaly detection and Linear Regression for income prediction."
+      "Created monthly and category-wise expense breakdowns for business reporting."
     ],
-    tech: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Scikit-learn", "MySQL", "Power BI"],
+    tech: ["Python", "Pandas", "SQL", "MySQL", "Power BI", "Excel"],
     live: "https://ai-powered-msme-financial-analysis.vercel.app/",
     github: "https://github.com/prathamesh-thakare47/AI-Powered-MSME-Financial-Analysis"
   },
   tracker: {
-    tag: "WEB APPLICATION & DASHBOARD",
-    title: "Job Application Tracker | Web Application",
+    tag: "ANALYTICS DASHBOARD & REPORTING",
+    title: "Job Application Tracker",
     metric: "100+ applications · Live CSV import & export",
-    desc: "Developed an interactive web application to manage and track job applications, interviews, and offers with live KPIs, charts, search, filtering, and CSV import/export.",
+    desc: "Developed an interactive tracking dashboard to manage job applications, interviews, and offers with live KPIs, search, filtering, and CSV import/export.",
     bullets: [
       "Created a dashboard displaying KPIs such as Applied, Interview, Offer, and Rejected applications.",
       "Implemented search and filtering functionality by company, role, location, and status.",
-      "Loaded 100+ applications with persistent browser storage (localStorage).",
-      "Enabled dynamic CSV import and export directly in the browser."
+      "Tracked 100+ applications with status distribution charts.",
+      "Enabled dynamic CSV import and export for easy Excel reporting."
     ],
-    tech: ["Python", "Streamlit", "MySQL", "Chart.js", "JavaScript", "Vercel"],
+    tech: ["Python", "SQL", "MySQL", "Excel", "Power BI"],
     live: "https://job-application-tracker-three-pearl.vercel.app/",
     github: "https://github.com/prathamesh-thakare47/Job-Application-Tracker"
   }
