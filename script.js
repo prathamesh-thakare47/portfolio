@@ -44,6 +44,21 @@ document.querySelectorAll(".copy-btn").forEach((btn) => {
 
 // Project Details Modal
 const projectData = {
+  fraud: {
+    tag: "FRAUD DETECTION & RISK ANALYTICS",
+    title: "Banking Fraud Analytics Dashboard",
+    metric: "56,746 transactions · 95 fraud cases · 0.17% fraud rate",
+    desc: "Built an end-to-end banking fraud detection analytics dashboard combining Python, SQL, Power BI, and an interactive Vercel web view with live CSV upload.",
+    bullets: [
+      "Analyzed 56,746 banking transactions to identify 95 fraud cases (0.17% fraud rate).",
+      "Evaluated classification performance using a Precision-Recall curve.",
+      "Visualized fraud distribution by hour of day and transaction amount bins.",
+      "Deployed a live dynamic dashboard on Vercel supporting instant CSV uploads."
+    ],
+    tech: ["Python", "SQL", "Scikit-learn", "Power BI", "Chart.js", "Vercel"],
+    live: "https://banking-fraud-analytics.vercel.app/",
+    github: "https://github.com/prathamesh-thakare47/banking-fraud-analytics"
+  },
   msme: {
     tag: "FINANCIAL ANALYTICS & ML",
     title: "AI-Powered MSME Financial Intelligence & Income Prediction System",
@@ -56,20 +71,22 @@ const projectData = {
       "Applied Isolation Forest for anomaly detection and Linear Regression for income prediction."
     ],
     tech: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Scikit-learn", "MySQL", "Power BI"],
+    live: "https://ai-powered-msme-financial-analysis.vercel.app/",
     github: "https://github.com/prathamesh-thakare47/AI-Powered-MSME-Financial-Analysis"
   },
   tracker: {
     tag: "WEB APPLICATION & DASHBOARD",
     title: "Job Application Tracker | Web Application",
-    metric: "MySQL + Streamlit · Excel & CSV report export",
-    desc: "Developed an interactive web application to manage and track job applications, interviews, and follow-ups in a centralized MySQL-backed dashboard.",
+    metric: "100+ applications · Live CSV import & export",
+    desc: "Developed an interactive web application to manage and track job applications, interviews, and offers with live KPIs, charts, search, filtering, and CSV import/export.",
     bullets: [
       "Created a dashboard displaying KPIs such as Applied, Interview, Offer, and Rejected applications.",
       "Implemented search and filtering functionality by company, role, location, and status.",
-      "Integrated MySQL database to store and update application records.",
-      "Generated reports using SQL queries and enabled Excel and CSV data exports."
+      "Loaded 100+ applications with persistent browser storage (localStorage).",
+      "Enabled dynamic CSV import and export directly in the browser."
     ],
-    tech: ["Python", "Streamlit", "MySQL", "Pandas", "Altair", "SQL"],
+    tech: ["Python", "Streamlit", "MySQL", "Chart.js", "JavaScript", "Vercel"],
+    live: "https://job-application-tracker-three-pearl.vercel.app/",
     github: "https://github.com/prathamesh-thakare47/Job-Application-Tracker"
   }
 };
@@ -86,6 +103,7 @@ document.querySelectorAll("[data-modal]").forEach((btn) => {
     document.getElementById("modalDesc").textContent = d.desc;
     document.getElementById("modalBullets").innerHTML = d.bullets.map((b) => `<li>${b}</li>`).join("");
     document.getElementById("modalTech").innerHTML = d.tech.map((t) => `<span class="pill">${t}</span>`).join("");
+    document.getElementById("modalLive").href = d.live;
     document.getElementById("modalGithub").href = d.github;
     modal.classList.add("open");
     modal.setAttribute("aria-hidden", "false");
